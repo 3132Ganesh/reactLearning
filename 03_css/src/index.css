@@ -1,0 +1,28 @@
+*{
+  margin:0;
+  padding :0;
+  box-sizing: border-box; 
+  font-family:'helvetica neue';
+}
+body{
+  heignt:100%;
+  width: 100%;
+}
+.btn
+{
+  background-color: #000;
+  color:#fff;
+  padding:10px 20px;
+  border-radius:5px;
+  display:inline-block;
+  margin:20px;
+}
+.header{
+  background-color: #c5a2a2;
+  color:#ec0f0f;
+  padding:10px 20px;
+  border-radius:5px;
+  display:inline-block;
+  margin:20px;
+}
+
